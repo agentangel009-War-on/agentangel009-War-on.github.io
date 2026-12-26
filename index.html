@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jessi — Profiler, counselor-to-be, independent journalist, and amateur fighter.">
+  <title>Jessi — Profiler · Counselor-to-be · Independent Journalist</title>
+  <style>
+    :root {
+      --ink: #17130f;
+      --paper: #f7f1e6;
+      --paper-2: #fffaf0;
+      --red: #b3201b;
+      --red-dark: #7d130f;
+      --gold: #c9972f;
+      --muted: #62574c;
+      --line: rgba(23, 19, 15, 0.16);
+      --shadow: 0 24px 60px rgba(23, 19, 15, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(179, 32, 27, 0.16), transparent 30rem),
+        linear-gradient(180deg, var(--paper-2), var(--paper));
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--red-dark); }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      font-family: Arial, Helvetica, sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    header .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; }
+    nav a:hover { color: var(--red); }
+
+    .hero { padding: clamp(64px, 11vw, 132px) 0 72px; }
+
+    .eyebrow {
+      color: var(--red);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+    }
+
+    h1 {
+      font-size: clamp(4.5rem, 14vw, 10rem);
+      line-height: 0.88;
+      letter-spacing: -0.055em;
+      margin: 0;
+    }
+
+    .roles {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(1rem, 2.4vw, 1.35rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin: 30px 0 0;
+    }
+
+    .roles span { color: var(--red); }
+
+    .manifesto {
+      max-width: 820px;
+      font-size: clamp(1.55rem, 4vw, 2.65rem);
+      line-height: 1.28;
+      margin: 52px 0 0;
+    }
+
+    .manifesto strong { color: var(--red-dark); }
+
+    .intro {
+      max-width: 760px;
+      font-size: 1.18rem;
+      color: #352d25;
+      margin: 34px 0 0;
+    }
+
+    section { padding: 72px 0; border-top: 1px solid var(--line); }
+
+    h2 {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.86rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin: 0 0 28px;
+    }
+
+    .project {
+      background: var(--ink);
+      color: var(--paper-2);
+      border-radius: 28px;
+      padding: clamp(30px, 6vw, 64px);
+      box-shadow: var(--shadow);
+    }
+
+    .project h3 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      line-height: 1.08;
+      margin: 0;
+      max-width: 900px;
+    }
+
+    .project p {
+      font-size: 1.18rem;
+      max-width: 760px;
+      color: #eadfce;
+    }
+
+    .questions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 38px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .questions div {
+      border: 1px solid rgba(255, 250, 240, 0.28);
+      border-radius: 18px;
+      padding: 20px;
+      font-weight: 700;
+    }
+
+    .questions b {
+      display: block;
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: rgba(255, 250, 240, 0.72);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 30px;
+      min-height: 190px;
+    }
+
+    .card .number {
+      color: var(--red);
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      font-size: 0.8rem;
+    }
+
+    .card h3 {
+      font-size: 1.75rem;
+      line-height: 1.15;
+      margin: 44px 0 0;
+    }
+
+    .closing {
+      font-size: clamp(2rem, 6vw, 4.8rem);
+      line-height: 1.08;
+      max-width: 900px;
+      margin: 0;
+    }
+
+    .closing em { color: var(--red-dark); }
+
+    footer {
+      padding: 34px 0 48px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 820px) {
+      .questions, .grid { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+      .card h3 { margin-top: 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div>Jessi</div>
+      <nav aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#current-project">Current Project</a>
+        <a href="#also-building">Also Building</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="about">
+      <p class="eyebrow">Profiler · Counselor-to-be · Independent Journalist · Amateur Fighter</p>
+      <h1>Jessi</h1>
+      <p class="roles">Patterns <span>/</span> People <span>/</span> Power <span>/</span> Truthful Humanity</p>
+
+      <p class="manifesto">
+        An amateur fighter, never one to shy away from a fight. This is my street fight:
+        a fight to retain meaning and intentionality in life.
+        <strong>For me, Christ. For you, choose your path.</strong>
+      </p>
+
+      <p class="intro">
+        I examine how money, sex, and power shape human behavior — and what Truthful Humanity
+        asks of us in response. Through profiling, counseling, and independent journalism,
+        I look for the patterns beneath people’s stories and the systems that influence their choices.
+      </p>
+    </div>
+
+    <section id="current-project">
+      <div class="wrap">
+        <h2>Current Project</h2>
+        <article class="project">
+          <h3>A Study of KKK to ICE: A Call to Action Against the Terrorism Breeding USA’s Xenophobia</h3>
+          <p>
+            A dissertation in progress examining oppression, exploitation, and power —
+            and asking what ordinary people can change once they recognize their own agency.
+          </p>
+          <div class="questions" aria-label="Research questions">
+            <div><b>Money</b>Who profits?</div>
+            <div><b>Sex</b>Who is exploited?</div>
+            <div><b>Power</b>Who controls?</div>
+            <div><b>Truthful Humanity</b>What will you do with yours?</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="also-building">
+      <div class="wrap">
+        <h2>Also Building</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="number">01</div>
+            <h3>Backdoor Project</h3>
+          </article>
+          <article class="card">
+            <div class="number">02</div>
+            <h3>SOP SACRE</h3>
+          </article>
+          <article class="card">
+            <div class="number">03</div>
+            <h3>TEFL Profundo</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="closing">Everyone has bias. <em>Will you let yours suppress another’s right to live?</em></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Jessi — profiler, counselor-to-be, independent journalist, amateur fighter.</div>
+  </footer>
+</body>
+</html>
